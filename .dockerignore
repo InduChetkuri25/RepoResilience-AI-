@@ -1,0 +1,15 @@
+**
+!Dockerfile
+!requirements.txt
+!backend/
+!backend/*.py
+!frontend/
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/index.html
+!frontend/vite.config.js
+!frontend/src/
+!frontend/src/**
+!frontend/public/
+!frontend/public/**
+**/__pycache__/
